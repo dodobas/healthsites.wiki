@@ -15,7 +15,7 @@
 
 * use **master** as the main branch
 * use *feature branches* or *forked repositories* as development branches
-* use *release branches* to prepare for the release (tags)
+* use tags to mark the release (tags)
 
 * http://endoflineblog.com/oneflow-a-git-branching-model-and-workflow
 
