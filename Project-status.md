@@ -56,6 +56,7 @@
 * deployment directory is 'not maintained'
 * OnBoarding new developers is not easy
   * we are advertising to use Docker for development but it's not clear how to set everything up
+* code in views is too complex, there is a mix of class based views and functional views
 
 ### Ideas
 
